@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/*
+!outputs/.gitkeep
+*.onnx
+*.mp4
+*.avi
+*.mov

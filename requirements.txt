@@ -1,0 +1,5 @@
+numpy>=1.26
+opencv-python>=4.8
+onnxruntime>=1.18
+huggingface-hub>=0.25
+pytest>=8.0
